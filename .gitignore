@@ -1,0 +1,21 @@
+# Ambientes Virtuais e Variáveis de Ambiente
+venv/
+.venv/
+env/
+.env
+
+# Arquivos Compilados do Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Configurações de IDEs e Editores
+.vscode/
+.idea/
+*.swp
+*.suo
+
+# Ferramentas Streamlit/Jupyter
+.streamlit/
+.ipynb_checkpoints/
